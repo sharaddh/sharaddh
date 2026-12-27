@@ -3,5 +3,4 @@
 </p>
 
 <h1 align="center">Sharad Rathore</h1>
-<p align="center"><strong>Applied AI/ML · Software Engineering · Product Development</strong></p>
 <p align="center"><strong>Research the problem. Engineer the solution. Build the product.</strong></p>
